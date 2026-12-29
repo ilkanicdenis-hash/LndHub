@@ -1,4 +1,4 @@
-// setup bitcoind rpc
+denisilkanic// setup bitcoind rpc
 const config = require('./config');
 let jayson = require('jayson/promise');
 let url = require('url');
